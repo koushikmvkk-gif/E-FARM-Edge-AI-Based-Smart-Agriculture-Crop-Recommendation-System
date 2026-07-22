@@ -1,0 +1,2 @@
+# E-FARM-Edge-AI-Based-Smart-Agriculture-Crop-Recommendation-System
+E-FARM is an intelligent agriculture system that combines IoT sensors and edge AI to analyze  field conditions and recommend suitable crops.The system uses real-time environmental data  along with image-based analysis to assist farmers in decision-making. It integrates sensor data fusion,edge computing and computer vision into a unified  platform. 
