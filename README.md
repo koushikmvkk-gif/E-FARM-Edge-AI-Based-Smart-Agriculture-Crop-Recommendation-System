@@ -13,6 +13,10 @@
 
 ---
 
+<p align="center">
+  <img src="images/e-farm-prototype.jpeg" alt="E-FARM prototype rover with onboard sensors and ESP32 electronics" width="700">
+</p>
+
 # 📖 Overview
 
 **E-FARM** is an **Edge AI-based Smart Agriculture Crop Recommendation System** designed to assist farmers in making data-driven agricultural decisions. The system continuously monitors important environmental parameters such as soil moisture, temperature, humidity, rainfall, and light intensity using IoT sensors.
